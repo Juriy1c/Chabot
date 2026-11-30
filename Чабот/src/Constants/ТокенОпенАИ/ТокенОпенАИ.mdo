@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a7ba8813-337c-404d-9444-36356f649a73">
+  <producedTypes>
+    <managerType typeId="40461df1-1d8f-40a6-ad59-850d2646fe52" valueTypeId="f17b931e-1a18-44c4-9fce-334089351018"/>
+    <valueManagerType typeId="2bb9350f-8ab8-47be-8c9c-367ec259b198" valueTypeId="0dec0689-cf98-47ef-9e60-5b6e6837bb0f"/>
+    <valueKeyType typeId="38bab524-7dcf-438a-b271-ae023abbdf42" valueTypeId="243dd86d-fb5e-459a-83df-21d720d17df5"/>
+  </producedTypes>
+  <name>ТокенОпенАИ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Токен опен АИ</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>150</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

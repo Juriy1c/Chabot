@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7c6172ce-c80a-4433-854d-46ab8ba628ae">
+  <name>Боты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Боты</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ВходящийНТТРЗапрос</content>
+  <content>Catalog.Юзеры</content>
+  <content>Catalog.Боты</content>
+  <content>Catalog.Валюты</content>
+  <content>Catalog.ЧасовыеПояса</content>
+  <content>InformationRegister.СообщенияТелеграма</content>
+  <content>InformationRegister.СообщенияКОтправке</content>
+  <content>Catalog.Языки</content>
+  <content>Catalog.События</content>
+  <content>InformationRegister.СообщенияДляПроверки</content>
+  <content>Constant.АдресШлюзаТелеграм</content>
+  <content>Constant.ТестТелеграма</content>
+  <content>Constant.ЗаписыватьЛоги</content>
+  <content>Constant.ТокенБота</content>
+  <content>InformationRegister.КешКнопок</content>
+</mdclass:Subsystem>

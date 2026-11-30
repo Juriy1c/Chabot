@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1f32cb36-4e59-4101-bbfe-4baca4355a51">
+  <producedTypes>
+    <managerType typeId="1be46009-965e-4747-9f08-280e15893bf4" valueTypeId="bd27da00-08c6-4037-9c31-7d43ef9c5002"/>
+    <valueManagerType typeId="d47eaef8-e6cc-4220-9359-f55834590a0d" valueTypeId="986a9c87-7576-4946-aaee-a751cafe3481"/>
+    <valueKeyType typeId="014952f1-25fc-406e-956c-3c8e5f3210a7" valueTypeId="beae0959-92dd-402e-a07a-7962bc77c712"/>
+  </producedTypes>
+  <name>ЗаписыватьЛоги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Записывать логи</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

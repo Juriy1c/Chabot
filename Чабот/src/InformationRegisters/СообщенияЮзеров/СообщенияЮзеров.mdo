@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="05eefbee-cf85-4f6a-96f6-3351eebe6472">
+  <producedTypes>
+    <selectionType typeId="c1d3e439-f1e4-43f5-97ec-c869683d8351" valueTypeId="7bd0c4d7-1d23-4d7f-bfe7-9f56aeb64d7b"/>
+    <listType typeId="23eb2cde-88fd-489f-9e23-68f3e262ce94" valueTypeId="f3bd6a70-c57e-44ac-b841-e48db6a637e1"/>
+    <managerType typeId="45ab9a75-55d3-4f51-8c1e-a36aec12c511" valueTypeId="ab3b7713-7d0b-4ed2-84d1-15f77c33a695"/>
+    <recordSetType typeId="3c5b94e0-fd78-44b9-87bf-fb55ab9da6ba" valueTypeId="64d61278-dac0-48e3-b99f-f25f82fdd06b"/>
+    <recordKeyType typeId="4713e2cc-9749-49c6-9070-0e2fba3c35de" valueTypeId="fe70d886-88ff-4d36-b5f7-4c92dd37ad52"/>
+    <recordType typeId="61938093-c558-492c-8079-e18d8ec7c44e" valueTypeId="f6fa62c7-a708-42fe-8e2b-40deefc40e99"/>
+    <recordManagerType typeId="509ed512-8e75-4c0a-9bdd-a479b111594f" valueTypeId="7e5b3775-3198-4740-9bdc-59d58eecb44e"/>
+  </producedTypes>
+  <name>СообщенияЮзеров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сообщения юзеров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="fa287a0e-7d7a-400a-92ff-a2b8cf970b14">
+    <name>Сообщение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <resources uuid="a03e009e-7d41-475e-ac82-624fab2f5c19">
+    <name>Массив</name>
+    <synonym>
+      <key>ru</key>
+      <value>Массив</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>250</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <dimensions uuid="88a635df-6efe-4fe2-8d47-901839c727c9">
+    <name>Группа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ОбъектыМодерации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="c263163b-56dc-4deb-9869-2da2139fe609">
+    <name>Юзер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Юзер</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>18</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

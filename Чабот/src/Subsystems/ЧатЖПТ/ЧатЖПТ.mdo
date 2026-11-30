@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2f4d98fd-4859-4b42-b4ca-5a2cb25ab3cb">
+  <name>ЧатЖПТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чат ЖПТ</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DataProcessor.ЧатЖПТ</content>
+  <content>Catalog.ЗапросыЖПТ</content>
+  <content>Document.ЛогиЖПТ</content>
+</mdclass:Subsystem>

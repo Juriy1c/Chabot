@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="478b8c46-3703-4515-9629-313419f58293">
+  <name>Модератор</name>
+  <synonym>
+    <key>ru</key>
+    <value>Модератор</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ОбъектыМодерации</content>
+  <content>InformationRegister.СообщенияДляПроверки</content>
+  <content>InformationRegister.СообщенияКОтправке</content>
+  <content>InformationRegister.СообщенияТелеграма</content>
+  <content>Catalog.СпамСообщения</content>
+  <content>InformationRegister.РейтингУчастника</content>
+  <content>InformationRegister.ГруппыСостав</content>
+  <content>Report.НовыеЮзеры</content>
+  <content>Catalog.КонтекстыГрупп</content>
+  <content>Catalog.Словарь</content>
+  <content>InformationRegister.СообщенияЮзеров</content>
+  <content>InformationRegister.ХешЧатов</content>
+  <content>InformationRegister.ХешСпама</content>
+</mdclass:Subsystem>

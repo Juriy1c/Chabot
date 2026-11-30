@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="49393737-1e96-4bcd-a6fc-a96597451df5">
+  <producedTypes>
+    <selectionType typeId="dab54ba8-ab6b-48d3-8f51-121ddecb8363" valueTypeId="df09b63d-eacb-42ac-99c1-cbb0174c4b42"/>
+    <listType typeId="e8719c3f-687c-404d-9e29-b7c8fa5b1110" valueTypeId="22d4ac0f-e959-49c9-a263-fb390ae62161"/>
+    <managerType typeId="03c68f31-d49c-42fe-9c9a-2ef5c10b842a" valueTypeId="fee65324-6dcb-456b-bf03-3fb08cfc1f31"/>
+    <recordSetType typeId="27798cda-3b0b-4cb2-9ab9-e334ccd1d7c1" valueTypeId="a98af962-abaf-49d5-8e4d-2cafff3bb018"/>
+    <recordKeyType typeId="6238a555-489c-4e06-86e0-715a5488b318" valueTypeId="813a6372-e850-4dde-bb72-2db8e4664801"/>
+    <recordType typeId="70c8a8e8-2322-497e-9203-bffd4b566a91" valueTypeId="454091bc-b445-43e0-801c-54d05e2cd658"/>
+    <recordManagerType typeId="12194e67-3669-44e2-9f28-4f3dc45f9c9d" valueTypeId="c9f9cd3e-f6e9-4ef6-bacd-f2c39a4d8be4"/>
+  </producedTypes>
+  <name>СообщенияДляПроверки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сообщения для проверки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="e51e0c09-487b-4c79-b000-fd5c3be35af7">
+    <name>Сообщение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <resources uuid="c4362ee7-0456-429a-acc1-f8235165a944">
+    <name>ИсходноеСообщение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходное сообщение</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="7bc229c4-cefe-40c8-b5b7-bac934109ae8">
+    <name>message_thread_id</name>
+    <synonym>
+      <key>ru</key>
+      <value>Message thread id</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="ebeb35bd-fe01-4be1-9e15-22f39c310c80">
+    <name>ЧатИД</name>
+    <synonym>
+      <key>ru</key>
+      <value>Чат ИД</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>20</precision>
+      </numberQualifiers>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="a40060fa-b923-4f89-87d2-8f6bb4308d3e">
+    <name>Отправитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправитель</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>30</precision>
+      </numberQualifiers>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="c2ec8cd0-b62e-4e13-bee1-4af3dd50158f">
+    <name>СообщенияИД</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщения ИД</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>20</precision>
+      </numberQualifiers>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

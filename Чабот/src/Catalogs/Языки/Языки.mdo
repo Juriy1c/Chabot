@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="79da2a5a-1c3a-441b-9851-bcb8d253b2c8">
+  <producedTypes>
+    <objectType typeId="78c1144f-ce66-4c98-9592-794e127336da" valueTypeId="5f90df5d-659e-423e-94b4-d7c78cdd6763"/>
+    <refType typeId="99388ef6-bc19-45d5-99ae-3fb7da79b366" valueTypeId="16316cc0-4c0c-4efa-8a04-0d1e69722d45"/>
+    <selectionType typeId="f0fc3e77-94ce-416b-acba-f0c964b2b101" valueTypeId="f0b782f2-0aee-4aef-82a6-062c89e217ac"/>
+    <listType typeId="60590ad6-24e8-4b3c-a783-78b70a19b01d" valueTypeId="518af434-5e3e-4f8f-b8f5-7892254b50f5"/>
+    <managerType typeId="8f9366ee-bad4-40fb-b4c5-766762b7f517" valueTypeId="89752ef9-c85d-4d18-8362-4a8152f918ff"/>
+  </producedTypes>
+  <name>Языки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Языки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Языки.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Языки.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>3</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

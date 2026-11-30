@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dfb84cc6-a92f-47f3-b366-ce66112990a6">
+  <name>Боты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Боты</value>
+  </synonym>
+  <rootURL>bots</rootURL>
+  <reuseSessions>AutoUse</reuseSessions>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="1da13514-2d10-460a-a816-660f70d88adf">
+    <name>Ping</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ping</value>
+    </synonym>
+    <template>/ping</template>
+    <methods uuid="cfcaa8b7-4315-4de4-9d39-1c16de50167d">
+      <name>GetPing</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get ping</value>
+      </synonym>
+      <handler>PingGetPing</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="ea166fb9-3ed0-4aa9-8264-a503985bff00">
+    <name>Send</name>
+    <synonym>
+      <key>ru</key>
+      <value>Send</value>
+    </synonym>
+    <template>/*</template>
+    <methods uuid="b294a77a-f216-485f-8180-9f2bdace3ccf">
+      <name>POSTSend</name>
+      <synonym>
+        <key>ru</key>
+        <value>POSTSend</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>SendPOSTSend</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

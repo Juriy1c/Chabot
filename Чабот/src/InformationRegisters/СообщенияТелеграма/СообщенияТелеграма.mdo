@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6aaa26fc-53df-4e3b-850f-f868a8bcd6fb">
+  <producedTypes>
+    <selectionType typeId="7b8c3883-bfaa-42da-a879-7f4f9fd823af" valueTypeId="965cb3c2-262a-453c-9f1d-f76e60ae2532"/>
+    <listType typeId="3f645361-8d7e-40e8-99f0-210d8d636e39" valueTypeId="0da7553b-5d83-47cb-a68a-d74394210133"/>
+    <managerType typeId="6a6ec4b9-c0e9-4817-a177-c7065d9b4076" valueTypeId="f63d5d7f-de91-4f26-8a14-2d703b4a05f1"/>
+    <recordSetType typeId="34a81681-cea6-49e7-a91e-69d92e808606" valueTypeId="22fd74f4-6c03-48ac-b159-4a3998ea28c0"/>
+    <recordKeyType typeId="eda9292b-a07c-4dd0-ad70-e2bd26d09522" valueTypeId="aa0e793c-6c43-4c57-83eb-cafcf42e76a1"/>
+    <recordType typeId="c499ed23-2bf5-427b-a2f6-46f42d358c26" valueTypeId="9cb08ade-4045-4577-ae4d-8df6b93867e9"/>
+    <recordManagerType typeId="7d294dd1-9efb-44e4-bc84-ee088d061404" valueTypeId="54c87add-a882-4fcf-bd87-81b20eb081e9"/>
+  </producedTypes>
+  <name>СообщенияТелеграма</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сообщения телеграма</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="568d975d-3920-455e-9183-745a372c82a2">
+    <name>ИД</name>
+    <synonym>
+      <key>ru</key>
+      <value>ИД</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>20</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="125d16cf-8f2b-400b-8149-8736e7c3d05a">
+    <name>Бот</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бот</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Боты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c84d9b81-7325-499c-b4c1-e79acf9eddb0">
+  <producedTypes>
+    <objectType typeId="296e51c6-497f-44fe-b009-bac1baca99d6" valueTypeId="c358f645-fa16-4f50-9be3-5b05e68cb138"/>
+    <managerType typeId="8fb81a39-7955-4a87-bcfe-cc2c08cc80e4" valueTypeId="bbf4f31a-a967-4b1e-8d3c-a09f3daa2372"/>
+  </producedTypes>
+  <name>ТелеграмБиблиотека</name>
+  <synonym>
+    <key>ru</key>
+    <value>Телеграм библиотека</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <attributes uuid="62a63a10-64b7-4be6-a8c3-034988536f5a">
+    <name>Бот</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бот</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Боты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="184c1e47-5522-4cee-931a-68318c049d59">
+    <name>Отправитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Юзеры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="18451666-0294-4834-8e52-72d31aa0133b">
+    <name>ТокенБота</name>
+    <synonym>
+      <key>ru</key>
+      <value>Токен бота</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>50</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="6aac9d46-822a-486d-8510-8e84ad56cdd5">
+    <name>ФорматТекста</name>
+    <synonym>
+      <key>ru</key>
+      <value>Формат текста</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>15</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="b0779ac3-0562-4d07-97e4-7523b83c242d">
+    <name>ИдЧата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ид чата</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>18</precision>
+      </numberQualifiers>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="33fbc653-3c5a-41ed-8028-c8dd55342561">
+    <name>ЗаписыватьЛоги</name>
+    <synonym>
+      <key>ru</key>
+      <value>Записывать логи</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="332d61cf-4e83-450e-ab00-4bd34d599b94">
+    <name>СПрокси</name>
+    <synonym>
+      <key>ru</key>
+      <value>С прокси</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="1f67c260-d44b-49cf-9763-22668f8d0f5a">
+    <name>ЭтоАдмин</name>
+    <synonym>
+      <key>ru</key>
+      <value>Это админ</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+</mdclass:DataProcessor>

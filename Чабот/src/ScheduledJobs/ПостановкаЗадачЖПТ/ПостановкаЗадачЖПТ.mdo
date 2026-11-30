@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="af748b45-d0cf-41dc-adb4-4bce42b11ca2">
+  <name>ПостановкаЗадачЖПТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Постановка задач ЖПТ</value>
+  </synonym>
+  <methodName>CommonModule.Модератор.СоздатьЗаданияРассылки</methodName>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

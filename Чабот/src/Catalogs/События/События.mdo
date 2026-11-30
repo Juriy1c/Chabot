@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ee0af3b5-a3dc-43a0-9aea-f73290fb87f0">
+  <producedTypes>
+    <objectType typeId="2dd34d13-d60d-46b1-80db-b2b98deffac3" valueTypeId="cccfd340-e097-4dd3-b8c5-6fa27ce955ea"/>
+    <refType typeId="b7f0433a-aced-41df-86e8-53b06d573cfa" valueTypeId="c3144fca-1d8c-4b48-b49f-f58e5129ae7d"/>
+    <selectionType typeId="92bdffd5-7c76-4a42-b2e2-16621066271a" valueTypeId="7c77e179-8594-46ce-be93-ef0076d58155"/>
+    <listType typeId="83080366-f1a5-4ea4-95a4-9992db1cae3b" valueTypeId="e6508647-47b4-4a5a-bea3-c8a376d2d3ba"/>
+    <managerType typeId="7e08d024-4c4a-4f7b-b4b9-27d70d4b9451" valueTypeId="11fe8ac9-fb19-4cc9-aff0-070dc8a34277"/>
+  </producedTypes>
+  <name>События</name>
+  <synonym>
+    <key>ru</key>
+    <value>События</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.События.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.События.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <tabularSections uuid="faccc63d-fbab-445e-93c4-36fada69150c">
+    <producedTypes>
+      <objectType typeId="a35ae940-4e41-46a0-a4ab-a7c7a4a1ba32" valueTypeId="d23cd6fa-ec40-4b4d-b20c-79a4aa49bc9b"/>
+      <rowType typeId="bee6311f-476c-47eb-9d78-e8ccf026054d" valueTypeId="4d890ab7-228c-46b3-bd55-018f2938a3c7"/>
+    </producedTypes>
+    <name>Заголовки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заголовки</value>
+    </synonym>
+    <attributes uuid="9647e385-15e0-4953-95a6-a6efdefa2278">
+      <name>Язык</name>
+      <synonym>
+        <key>ru</key>
+        <value>Язык</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>3</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="2d742a3b-0d0f-42c0-9739-50726e165c31">
+      <name>Текст</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текст</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>999</length>
+        </stringQualifiers>
+      </type>
+      <multiLine>true</multiLine>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Catalog>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="75632644-2870-4afa-99c6-f201cac261f3">
+  <name>ОчисткаЛогов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очистка логов</value>
+  </synonym>
+  <methodName>CommonModule.Модератор.ОчиститьЛоги</methodName>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

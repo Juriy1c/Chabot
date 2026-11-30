@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f54ed929-7083-4be5-8629-f82e560dce5d">
+  <producedTypes>
+    <refType typeId="083ad1d5-9940-4117-a165-539da1b2e92e" valueTypeId="b7f426a0-3531-4f5d-b8bb-aeed8ebd7547"/>
+    <listType typeId="38870187-3094-4dff-b1c8-6ed15690b8ee" valueTypeId="8bf1a93a-774e-4a5e-a780-42a8c265d085"/>
+    <managerType typeId="4419ce7a-ec54-4129-b11e-75aea4192a4b" valueTypeId="31fc321b-2a23-4e09-9c31-fcf1caa51e34"/>
+  </producedTypes>
+  <name>СвойстваКнопок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Свойства кнопок</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="85d69130-d931-43a7-95b9-e29a0b1a6f8d">
+    <name>ГлавноеМеню</name>
+    <synonym>
+      <key>ru</key>
+      <value>Главное меню</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

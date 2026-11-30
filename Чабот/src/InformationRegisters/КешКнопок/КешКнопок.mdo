@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3bbec433-982e-447e-9284-7206c3e45e25">
+  <producedTypes>
+    <selectionType typeId="944700ad-429d-4b8a-b697-b2b7d57ec629" valueTypeId="f458edac-3969-482c-8585-3d032f7f8fa5"/>
+    <listType typeId="63c81c2d-56ad-46fe-8e33-ea1185d40320" valueTypeId="bb56fd45-20c3-48a0-817d-5be2a3e93ed7"/>
+    <managerType typeId="604bb1bf-7a92-4905-bdd7-ffcb003cc002" valueTypeId="dcd253ea-805c-49b3-947f-42c05e371423"/>
+    <recordSetType typeId="14a3ba40-8d79-4e52-9617-dabcdb44e529" valueTypeId="455da974-9b0b-469a-bd9e-8343284223ce"/>
+    <recordKeyType typeId="3651e36c-f497-4dad-9723-df4c80481e84" valueTypeId="e985b323-6059-4fd5-bad3-22d96debf83e"/>
+    <recordType typeId="d58434a0-eaf8-4e9e-92c8-a0d8476b8b86" valueTypeId="2ff42e6e-dc0b-4569-959a-21bda23ea5f1"/>
+    <recordManagerType typeId="b924d51c-214f-4683-baa3-25514775935f" valueTypeId="6e6254a7-8a2c-4c22-8d73-10b12a19a2d6"/>
+  </producedTypes>
+  <name>КешКнопок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Кеш кнопок</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="454d276b-10b4-4dda-a9c3-ef856db17998">
+    <name>СтруктураКнопки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура кнопки</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="a7b0f010-4d15-4fba-9ea7-32b39e0e8524">
+    <name>ДатаКнопки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата кнопки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="945593ca-5913-4cab-a74d-c5a9de95e040">
+    <name>Ключ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ключ</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>42</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

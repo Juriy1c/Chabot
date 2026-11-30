@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="01eb6441-3184-4420-83e5-5b058faf7c43">
+  <producedTypes>
+    <selectionType typeId="de4f26b0-6919-40aa-8a5a-2d31cc60b152" valueTypeId="f2dd6d1a-c74a-475f-bd84-4cde045027d3"/>
+    <listType typeId="bbb48eec-9768-44e6-9b41-b623c063bc3b" valueTypeId="abc7ec3c-ad73-483d-a6fa-72defe08762b"/>
+    <managerType typeId="00ae5606-d2ff-484b-8576-3f5ee2df49b6" valueTypeId="87d231e5-ec91-4ede-8680-ad08cc9147bd"/>
+    <recordSetType typeId="28274e61-10b9-41cc-8167-a56a29ae9fcd" valueTypeId="b9743443-58b7-43c9-b6cf-bb9484e144f3"/>
+    <recordKeyType typeId="890d5958-8685-4ca2-b6be-cba1bc26f410" valueTypeId="24c2d31a-1513-4d33-b92d-00140c1b6e8c"/>
+    <recordType typeId="39fa9968-ef20-45ea-863a-3808b8c6d163" valueTypeId="bc12a64b-d80f-451d-9e92-db75f4378f2f"/>
+    <recordManagerType typeId="7566229c-9539-4039-843d-8fd42bee82b6" valueTypeId="8b431a6f-ab8e-4a01-9931-c5d4dbca6d14"/>
+  </producedTypes>
+  <name>ХешСпама</name>
+  <synonym>
+    <key>ru</key>
+    <value>Хеш спама</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="0f8b64f0-2707-41f1-b5e9-87ef2b5c3281">
+    <name>Группа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Группа</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>22</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="d1ad462e-2319-4119-b30e-d40a0f49b1f2">
+    <name>СпамСообщение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Спам сообщение</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СпамСообщения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="0fe1d381-155b-48ac-b608-266ae36321fb">
+    <name>Хеш</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хеш</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

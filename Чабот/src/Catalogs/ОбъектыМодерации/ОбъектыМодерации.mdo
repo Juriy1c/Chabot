@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5e60575d-ad83-447f-b0e4-d5f34f8e5919">
+  <producedTypes>
+    <objectType typeId="f7821d70-951a-4f49-bb58-84c7a6d902f9" valueTypeId="8998e5d9-51ac-40f0-831b-d566b429658a"/>
+    <refType typeId="40af9145-3cb0-4319-9009-5f94e10bf7ff" valueTypeId="10895abb-556d-4c62-9e59-b4b7939500b1"/>
+    <selectionType typeId="954bba53-dda3-4f5e-a6e2-348e4aff8313" valueTypeId="f259bd52-9e50-4e83-ba8e-db2d3658ace0"/>
+    <listType typeId="a0bb8e56-fa8d-4aa1-81fc-6544d9317ebe" valueTypeId="f57d24e2-78c7-4b9f-a091-0d366a6cfa46"/>
+    <managerType typeId="a15982b0-b483-4e54-b7d1-d1caf7bca829" valueTypeId="88edfc52-b355-4795-8423-9a0aa736cecb"/>
+  </producedTypes>
+  <name>ОбъектыМодерации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Объекты модерации</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ОбъектыМодерации.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ОбъектыМодерации.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>PredefinedDataName</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Predefined</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>DeletionMark</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>IsFolder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Owner</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Parent</name>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Description</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Code</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>25</codeLength>
+  <descriptionLength>32</descriptionLength>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="cbe29bd1-fc16-40ed-ad2f-a6898bc6083a">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>255</length>
+      </stringQualifiers>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6ec1fea2-5a6a-497c-8a23-618bfac5e47f">
+    <name>Тип</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ТипыОбъектовМодерации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="29581e60-9d33-48b0-8ef7-afe8e2742dfe">
+    <name>ЛогГруппы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Лог группы</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ОбъектыМодерации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="bd5cfca3-5c8f-4639-b3a7-b7d76bd5b867">
+    <name>ЗапросЖПТ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запрос ЖПТ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЗапросыЖПТ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="0f59b70b-972b-44c3-af72-2b5301ce6d0c">
+    <name>Активно</name>
+    <synonym>
+      <key>ru</key>
+      <value>Активно</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5e037f6c-31dc-46b6-babe-4539e25630bf">
+    <name>РучнаяМодерация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ручная модерация</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="32e9b05e-32d8-46d7-91fe-6a284a5b9e63">
+    <name>ТаймингКонтекста</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тайминг контекста</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="06d2adf6-6aa1-46fe-b643-70cd9a46a8cd">
+    <name>ДлинаКонтекста</name>
+    <synonym>
+      <key>ru</key>
+      <value>Длина контекста</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ef7e4702-d7dd-41cf-ae6b-a92f7078d5a4">
+    <name>ВхожденийВКонтекст</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вхождений в контекст</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>4</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="bfe53ee4-533e-4630-a554-f8bc9ab1f310">
+    <name>УдалятьСтарые</name>
+    <synonym>
+      <key>ru</key>
+      <value>Удалять старые</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="7e081df8-1f78-46d9-a3fc-6f4c7160ab4a">
+    <producedTypes>
+      <objectType typeId="f7c618e5-d71e-4864-a74b-154c7b87612f" valueTypeId="bb9dbde0-8a68-4089-b25a-2c5385b249aa"/>
+      <rowType typeId="580d2eae-c650-4dd7-a83e-f7b4f9a96142" valueTypeId="17c18fae-0958-43eb-88d5-44daa38a67d4"/>
+    </producedTypes>
+    <name>Администраторы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Администраторы</value>
+    </synonym>
+    <attributes uuid="37397f75-9e0b-44c1-ae75-47fc1d746fd0">
+      <name>Администратор</name>
+      <synonym>
+        <key>ru</key>
+        <value>Администратор</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Боты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="f382161b-669b-4e4c-a7b4-5a790ddd3b20">
+    <producedTypes>
+      <objectType typeId="4c85dbef-362f-4538-ba87-8910abc62300" valueTypeId="d32bd4f8-d7f5-4b2c-aec6-71998c1529a3"/>
+      <rowType typeId="f7e1d83d-858f-4ee9-8fd4-4269eab6e7fa" valueTypeId="5861f098-2a93-4194-9af3-12bb943b3982"/>
+    </producedTypes>
+    <name>ЗапросыЖПТ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запросы ЖПТ</value>
+    </synonym>
+    <attributes uuid="9e42e7e9-6198-42ea-84fc-ee5b33a0c8c4">
+      <name>ЗапросЖПТ</name>
+      <synonym>
+        <key>ru</key>
+        <value>Запрос ЖПТ</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ЗапросыЖПТ</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Catalog>

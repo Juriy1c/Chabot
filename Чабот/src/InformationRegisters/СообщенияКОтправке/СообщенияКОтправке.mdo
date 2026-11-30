@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2c5d4146-8389-4595-b9b6-ed1912a52fd8">
+  <producedTypes>
+    <selectionType typeId="7f3cbeff-8c98-4bbe-b536-9b3cfe3bf587" valueTypeId="b42e1888-bfcb-4ec3-ba84-f22fe0c24cda"/>
+    <listType typeId="7966dae8-70bb-4d88-9371-9876df9bcab2" valueTypeId="ac28885b-ab6c-4177-94f8-9c280302fd1f"/>
+    <managerType typeId="005d8294-013f-4912-8a65-510947f5b700" valueTypeId="b3b13cca-a599-4520-acef-a6ff20af53e0"/>
+    <recordSetType typeId="3e99f442-4d9c-4c12-8446-6098d4341a8a" valueTypeId="c7e3b79b-4777-430d-878e-86a1092deedb"/>
+    <recordKeyType typeId="b9739c77-dc38-4219-af31-8eadf795266b" valueTypeId="6a79e233-e8bc-4e46-af77-e833ca72984f"/>
+    <recordType typeId="c473ead3-41dd-4515-9dfe-6acc2dbf039b" valueTypeId="666b23b8-89c2-499b-ac84-982e0d6f47c8"/>
+    <recordManagerType typeId="0cb278fa-774b-4040-9570-8c62a0ac557d" valueTypeId="8a1dfcb1-585a-4a00-a14b-4e9f910d64d8"/>
+  </producedTypes>
+  <name>СообщенияКОтправке</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сообщения к отправке</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="3c9f70d1-7957-4de9-bbf2-485293b6d6d1">
+    <name>Сообщение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+  </resources>
+  <dimensions uuid="f309cd9b-8be1-49fc-8373-87f299f675b0">
+    <name>Бот</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бот</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Боты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="8373433b-9f6d-4077-8db4-173b0a5001f0">
+    <name>Получатель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получатель</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>30</precision>
+      </numberQualifiers>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>ЧГ=0</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="5358d13c-bc30-4b21-b31e-b6c8af002955">
+    <name>ЗапросЖПТ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запрос ЖПТ</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЗапросыЖПТ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="a7f4d667-0cdd-40a4-9394-6356cd73d88b">
+    <name>Задача</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задача</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>12</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

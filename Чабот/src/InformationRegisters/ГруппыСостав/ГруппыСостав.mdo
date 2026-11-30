@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fe58bd6f-56b0-4842-ab16-a97c30e94b97">
+  <producedTypes>
+    <selectionType typeId="ece04389-40b6-4ff5-ae23-11ecba91d302" valueTypeId="de9c9b9f-eafd-441f-95c3-e166d699e9c4"/>
+    <listType typeId="6064cfc9-68a2-4289-9ade-e67e6f603147" valueTypeId="5bc2cf45-9dc5-4ad0-8fd4-8ed012f7e18d"/>
+    <managerType typeId="893f3d66-f130-40b3-95d2-8804c229aa31" valueTypeId="afe96eea-0e58-40c3-9208-4567d5011069"/>
+    <recordSetType typeId="c49a1293-2827-4283-a493-df52d7f82f01" valueTypeId="7ac3c43b-0440-4eb1-9f1d-fe951adfafdc"/>
+    <recordKeyType typeId="9ffb39c0-b8e9-41f8-955c-90132c3846e7" valueTypeId="b5fd8465-391f-4e4e-af77-b7cea9076a97"/>
+    <recordType typeId="47837b7f-70d5-45a6-90fb-bcdfd9050b01" valueTypeId="77ac8299-7c60-45ec-a4ba-5070d5142be3"/>
+    <recordManagerType typeId="50880883-a93d-4d6f-9ff9-ecaf7d100d46" valueTypeId="b0d87341-9f9a-4050-b03e-fdc4420a9334"/>
+  </producedTypes>
+  <name>ГруппыСостав</name>
+  <synonym>
+    <key>ru</key>
+    <value>Группы состав</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="7e06b43c-63c9-49af-99cb-f1f7d56ace51">
+    <name>Вход</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вход</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="17ad8b5f-d0aa-4fc7-b9e8-9414092d783d">
+    <name>Выход</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выход</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1f1df0b6-df86-4073-b9e3-2ebd19f1e28f">
+    <name>ДатаОбновления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата обновления</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="2384e198-0ce4-4b0f-be78-c2fc682d7c52">
+    <name>Группа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Группа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ОбъектыМодерации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="7f2cf100-547d-4251-98ba-e6867bf11a76">
+    <name>Участник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Участник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Юзеры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1fedc6c1-800e-459a-9e14-8173154e6fec">
+  <producedTypes>
+    <objectType typeId="60b99100-68cb-43cc-b0c0-a7b4a838ab1b" valueTypeId="924624a6-405b-4edb-927e-db075930ed3d"/>
+    <refType typeId="4dfd4f3d-00f4-427e-9641-05923b3c28b6" valueTypeId="7c610245-c399-4fc6-b7ee-2dcd6e2d424f"/>
+    <selectionType typeId="ae6c037e-1bd3-4aec-bee8-3789672aabbb" valueTypeId="995a403f-8d9d-4ede-8fbc-20202e5139e6"/>
+    <listType typeId="fb23094e-7fdd-4e0a-b2ed-0153b8d0b9e3" valueTypeId="4f1c85f5-8d28-4467-be8e-bd7e92565b97"/>
+    <managerType typeId="f711eeb4-9b05-49c3-b0df-d32c2eb8daf2" valueTypeId="550ec047-1456-4e00-afb9-6093b7967311"/>
+  </producedTypes>
+  <name>ЧасовыеПояса</name>
+  <synonym>
+    <key>ru</key>
+    <value>Часовые пояса</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ЧасовыеПояса.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ЧасовыеПояса.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>3</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

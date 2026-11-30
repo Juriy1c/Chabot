@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="727d5a85-bb3e-4645-9909-c1db40cba76f">
+  <producedTypes>
+    <refType typeId="e2e35f9f-2827-4ebd-8d9c-f2e259131b75" valueTypeId="deebeb3c-dd0f-4f52-9d0d-562aa3240237"/>
+    <listType typeId="4d6c40d9-5ad8-4ed2-aaaf-fc036f839f6d" valueTypeId="79a960a5-9a5b-4329-b3da-cb9d85bf4690"/>
+    <managerType typeId="ed539c20-1e3c-43d0-811c-83abb612a974" valueTypeId="778e08ac-b39a-4ecb-8b27-60a575d22810"/>
+  </producedTypes>
+  <name>ТипыОбъектовМодерации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы объектов модерации</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="bddeccee-2739-4855-adb4-6d820dfe5e9c">
+    <name>Канал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Канал</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9f478bc8-d91a-44c4-8491-47188b69bb7e">
+    <name>Group</name>
+    <synonym>
+      <key>ru</key>
+      <value>Group</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1ebea33d-e1c3-4ddc-beff-8343b667f8d3">
+    <name>supergroup</name>
+    <synonym>
+      <key>ru</key>
+      <value>Supergroup</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

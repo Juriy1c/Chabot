@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="937aec22-d159-420c-8489-8866d73a97d2">
+  <producedTypes>
+    <objectType typeId="a9b83f3b-5f74-4b1f-8594-3578795f24f6" valueTypeId="4c1cb611-619a-46c9-afaf-7a1495d58277"/>
+    <refType typeId="54f05823-6e84-4d66-85f8-972fdfa0ab67" valueTypeId="e141a845-98cc-460a-8bfc-921bd3cd43c3"/>
+    <selectionType typeId="ef6ad9bc-3dec-4576-a5b3-d48c6be17ddf" valueTypeId="d71e7e88-2dc7-432c-8d33-4f043b5ddfb1"/>
+    <listType typeId="13b5cf5e-15a5-406a-8678-6476b95c8376" valueTypeId="b74a9cbc-3d2c-43a1-99ec-29d2b288d9c0"/>
+    <managerType typeId="8f1a8d1c-e159-4a5e-b60b-5a25db8d9156" valueTypeId="9ca00934-09df-444a-a2ab-2267280338f2"/>
+  </producedTypes>
+  <name>ЛогиЖПТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Логи ЖПТ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ЛогиЖПТ.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ЛогиЖПТ.Form.ФормаДокумента</defaultObjectForm>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="16f24f0b-9127-4f87-8e0a-d94bab37e8ee">
+    <name>Ответ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответ</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cfed9a8c-2515-4a25-9aaa-bdd6bba41173">
+    <name>Модель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Модель</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>99</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue">
+      <value></value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="8c785fe2-e68e-4e66-8841-62e85873d56e">
+    <name>Запрос</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запрос</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЗапросыЖПТ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="ab2bd254-bd51-4f30-8636-1fd052858db0">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="a4f11352-bb94-4a5d-85a3-d78652fb1909">
+    <producedTypes>
+      <objectType typeId="8c5ded7c-7a65-47b1-a8ad-d235e9a3c429" valueTypeId="e32111d6-0001-4ac2-971c-0484e16b0d3a"/>
+      <rowType typeId="0addc632-44a4-461a-bcfc-607b76182e47" valueTypeId="4094eb96-2d74-460b-8703-8ef7f38abaf0"/>
+    </producedTypes>
+    <name>СтруктураЗапроса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура запроса</value>
+    </synonym>
+    <attributes uuid="fc4c3100-cbe3-4df1-9ea9-9c19fa05c0aa">
+      <name>Роль</name>
+      <synonym>
+        <key>ru</key>
+        <value>Роль</value>
+      </synonym>
+      <type>
+        <types>EnumRef.РолиДляЖПТ</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="2da07de2-5e95-4f16-b447-c389f25ab5a7">
+      <name>Контент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Контент</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <multiLine>true</multiLine>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

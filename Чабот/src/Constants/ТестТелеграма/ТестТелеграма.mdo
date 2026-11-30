@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8e2a0466-d6fd-4713-925d-2208b3afcd56">
+  <producedTypes>
+    <managerType typeId="932ae1e1-188a-4f51-a5d9-8d26bed042c3" valueTypeId="f3163716-2f43-48cf-b3eb-76cdf83122f8"/>
+    <valueManagerType typeId="934df6b1-628b-4466-b5bc-e016556bab58" valueTypeId="040a0084-933b-4c2f-9764-5a6bbe464f50"/>
+    <valueKeyType typeId="b7050b55-65da-49f0-8662-84af5d822bb7" valueTypeId="dd5f8d72-88a2-4896-a590-313cfc0d8f94"/>
+  </producedTypes>
+  <name>ТестТелеграма</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тест телеграма</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

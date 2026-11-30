@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="715882c1-ee34-4a6f-b934-015659e5bb8a">
+  <producedTypes>
+    <managerType typeId="205081f5-edc5-4df7-b479-e3349122115e" valueTypeId="ac59d033-55cf-46eb-a524-e00282c96ca3"/>
+    <valueManagerType typeId="3fdc10ac-17ea-424b-a6f4-53bbe464c24a" valueTypeId="f9066aab-fe0a-4353-85c8-d0f9aa985d32"/>
+    <valueKeyType typeId="c320c468-bff1-4de6-9216-7047f4dfd761" valueTypeId="dc54b196-2630-406f-87fc-c9f799d15757"/>
+  </producedTypes>
+  <name>АдресШлюзаТелеграм</name>
+  <synonym>
+    <key>ru</key>
+    <value>Адрес шлюза телеграм</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>250</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

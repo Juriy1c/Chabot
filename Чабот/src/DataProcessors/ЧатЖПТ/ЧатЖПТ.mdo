@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0e707654-d5e7-40d0-80d5-9d6bb18daaaa">
+  <producedTypes>
+    <objectType typeId="01478b14-f40a-4347-bb04-55a589e3d0cf" valueTypeId="3e1ea1e9-6c91-4a51-a6e2-ea42b3db8b9c"/>
+    <managerType typeId="ffa2e430-da49-4fc8-b20c-01140b737861" valueTypeId="7f22d77e-33cb-46c4-a4a9-7682c932705a"/>
+  </producedTypes>
+  <name>ЧатЖПТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чат ЖПТ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:DataProcessor>
