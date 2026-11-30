@@ -10,4 +10,5 @@
   <content>DataProcessor.ЧатЖПТ</content>
   <content>Catalog.ЗапросыЖПТ</content>
   <content>Document.ЛогиЖПТ</content>
+  <content>Constant.ТокенОпенАИ</content>
 </mdclass:Subsystem>
