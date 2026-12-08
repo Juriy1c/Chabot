@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b9d4ab8e-47d1-4171-882f-efdcce7d6790">
+  <producedTypes>
+    <objectType typeId="b0f19d93-9228-4a5f-aa78-5f7f58b6649a" valueTypeId="8eee1a6e-5477-42cc-ae8e-4ce6862e2ab6"/>
+    <managerType typeId="3a2e0c81-ab73-47b0-b94d-c8e86cf4b65e" valueTypeId="a6050e3b-4112-4f6f-87ae-854af560691e"/>
+  </producedTypes>
+  <name>РаботаСоСлаварем</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа со славарем</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.РаботаСоСлаварем.Form.Форма</defaultForm>
+  <attributes uuid="8e7448c4-266d-4886-b377-f35cc2a67bbc">
+    <name>ТекущийСловарь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущий словарь</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Словарь</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="9b3566ab-4feb-419e-af8f-15201fa39c14">
+    <producedTypes>
+      <objectType typeId="f50d0715-ddf5-4ac4-ae4b-3be1cdc9029d" valueTypeId="d397be86-4a0a-44c0-9777-98c7913991a2"/>
+      <rowType typeId="ab9b966d-58cd-44cd-9b23-66714c56cb8e" valueTypeId="70d5b8d9-b696-40c9-be0e-7f36008b98bd"/>
+    </producedTypes>
+    <name>ТекущееСлово</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текущее слово</value>
+    </synonym>
+    <attributes uuid="85ccfb43-0ad6-49dd-a401-a57d1729d7c0">
+      <name>Слово</name>
+      <synonym>
+        <key>ru</key>
+        <value>Слово</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>25</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="49fb5f60-e743-4247-ac06-28548e0d8e18">
+    <producedTypes>
+      <objectType typeId="1d05006a-a89d-421a-9a19-2cfb9f4c0181" valueTypeId="33a6535a-8fdd-434d-8474-ed6a2f632b49"/>
+      <rowType typeId="ddbfaee6-4ac7-456b-9530-358e64437d2b" valueTypeId="86b7cb52-2e1d-43ac-b5d9-c6a6f3f7a21e"/>
+    </producedTypes>
+    <name>НовыйСловарь</name>
+    <synonym>
+      <key>ru</key>
+      <value>Новый словарь</value>
+    </synonym>
+    <attributes uuid="b2a6f565-7ff5-44d9-a0ef-26544d60bd9a">
+      <name>Слово</name>
+      <synonym>
+        <key>ru</key>
+        <value>Слово</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>25</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="ca48e892-4587-46a0-bfa5-992a2efbb1fa">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

@@ -519,6 +519,7 @@
   <dataProcessors>DataProcessor.Сканирование</dataProcessors>
   <dataProcessors>DataProcessor.ЧатЖПТ</dataProcessors>
   <dataProcessors>DataProcessor.ТелеграмБиблиотека</dataProcessors>
+  <dataProcessors>DataProcessor.РаботаСоСлаварем</dataProcessors>
   <informationRegisters>InformationRegister.БезопасноеХранилищеДанных</informationRegisters>
   <informationRegisters>InformationRegister.ВерсииПодсистем</informationRegisters>
   <informationRegisters>InformationRegister.ДанныеОбработанныеВЦентральномУзлеРИБ</informationRegisters>
