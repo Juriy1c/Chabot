@@ -389,7 +389,7 @@
               <horizontalAlign>Left</horizontalAlign>
             </extInfo>
           </extendedTooltip>
-          <commandName>Form.Command.Новый</commandName>
+          <commandName>Form.Command.НовыйСловарь</commandName>
           <representation>Auto</representation>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -715,10 +715,10 @@
     <currentRowUse>Auto</currentRowUse>
   </formCommands>
   <formCommands>
-    <name>Новый</name>
+    <name>НовыйСловарь</name>
     <title>
       <key>ru</key>
-      <value>Новый</value>
+      <value>Новый словарь</value>
     </title>
     <id>3</id>
     <use>
@@ -726,7 +726,7 @@
     </use>
     <action xsi:type="form:FormCommandHandlerContainer">
       <handler>
-        <name>Новый</name>
+        <name>НовыйСловарь</name>
       </handler>
     </action>
     <currentRowUse>Auto</currentRowUse>
